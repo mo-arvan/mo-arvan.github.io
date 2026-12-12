@@ -24,10 +24,12 @@ latest_posts:
   limit: 3
 ---
 
-I build AI systems for settings where a wrong answer has consequences, and I measure whether they are good enough to trust. I am a postdoctoral research scholar at the University of Illinois Chicago, where I work on clinical AI.
+I am a postdoctoral research associate at the AI.Health4All Center at the University of Illinois Chicago, where I build and evaluate AI systems for clinical care.
 
-I build the system and its evaluation together. My latest is a multi-step, tool-using AI agent that drafts research impact records, turning a task estimated at 15 hours into a median of 14 minutes of review. I owned its evaluation end to end, from a precision-and-recall regression gate on every prompt change to live review, where two independent reviewers accepted or edited 81.7% of its findings.
+My current work covers AI agents evaluated inside the workflows they serve (JCTS 2026), clinical question answering grounded in patient records (CL4Health 2026, BioNLP 2025), multi-agent medical reasoning (arXiv 2025), and computable phenotypes for underdiagnosed conditions (JMIR Research Protocols 2026).
 
-My PhD was on evaluation, asking why results in language and speech research fail to reproduce. I audited 27,717 papers across seven conferences for how they report experiments, and ran four reproduction studies of human evaluations with the international ReproHum consortium. Rerunning published evaluations, I found 66% relative variability in human grammar ratings of the same system, the kind of instability that also affects the ratings used to train reward models and benchmark LLM judges.
+My PhD research, _Machine Learning and Open Science: On Risks and Challenges_ (UIC, 2024, advised by Natalie Parde), studied evaluation and reproducibility in machine learning as a measurement problem, treating uncertainty in evaluation as something to quantify rather than ignore. I examined whether released source code is enough to reproduce a result (EMNLP 2022) and the reproducibility of human evaluations, finding 66% relative variability in grammar scores for the same system in a reproduction study with the international ReproHum consortium (HumEval 2023, Insights 2023).
 
-Outside academia, I apply the same approach to public systems. [Chicago's Fire Inspection Gap](/blog/2026/chicagos-fire-inspection-gap/) starts from an audit finding that only 16.8% of the city's fire inspection records showed an annual inspection, then builds a public-data inventory, a risk-ranked inspection queue, and a costed plan to close the gap.
+Outside research, I build public-interest projects on transparency in civic systems, such as [_Chicago's Fire Inspection Gap_](/blog/2026/chicagos-fire-inspection-gap/) (2026).
+
+Before graduate school, I was a software engineer, a startup co-founder, and a robotics researcher on a RoboCup Rescue team. I hold a BSc in Software Engineering from Qazvin Islamic Azad University.
