@@ -24,7 +24,7 @@ latest_posts:
   limit: 3
 ---
 
-I build AI systems for high-stakes settings and test whether they deserve trust. I am a postdoctoral research scholar at the University of Illinois Chicago, working mostly in clinical care, where I have the data access and collaborators to study systems in real use.
+I build AI systems for high-stakes settings and test whether they deserve trust. I am a postdoctoral research scholar at the University of Illinois Chicago, where most of my work is in clinical care.
 
 My approach starts from where a system actually fails. I design against that failure and decide what counts as success before measuring anything. I came to this through reproducibility research in NLP, which asked whether published results hold up when someone else runs them.
 
