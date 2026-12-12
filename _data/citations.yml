@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-08-17'
+  last_updated: '2026-12-11'
 papers:
   -Ht6JFEAAAAJ:0EnyYjriUFMC:
-    citations: 0
+    citations: 11
     title: 'TeamMedAgents: Pareto-Efficient Multi-Agent Medical Reasoning Through Teamwork Theory'
     year: '2025'
   -Ht6JFEAAAAJ:2osOgNQ5qMEC:
-    citations: 30
+    citations: 33
     title: 'Reproducibility in computational linguistics: Is source code enough?'
     year: '2022'
   -Ht6JFEAAAAJ:5nxA0vEk-isC:
@@ -15,50 +15,42 @@ papers:
     year: '2026'
   -Ht6JFEAAAAJ:9yKSN-GCB0IC:
     citations: 1
-    title: Human Interaction with Intelligent Virtual Assistant in a Noisy Environment
+    title: 'Human Interaction with Intelligent Virtual Assistant in a Noisy Environment'
     year: '2022'
   -Ht6JFEAAAAJ:IjCSPb-OGe4C:
-    citations: 2
-    title: Exploring Variation of Results from Different Experimental Conditions
+    citations: 3
+    title: 'Exploring Variation of Results from Different Experimental Conditions'
     year: '2023'
-  -Ht6JFEAAAAJ:LkGwnXOMwfcC:
-    citations: 8
-    title: 'TeamMedAgents: Enhancing medical decision-making of LLMs through structured teamwork'
-    year: '2025'
   -Ht6JFEAAAAJ:Se3iqnhoufwC:
-    citations: 0
+    citations: 1
     title: 'UIC-AIHealth4All at ArchEHR-QA 2026: Answer-First Evidence Grounding for Clinical Question Answering'
     year: '2026'
   -Ht6JFEAAAAJ:Tyk-4Ss8FVUC:
     citations: 4
-    title: Linguistic Cognitive Load Analysis on Dialogues with an Intelligent Virtual Assistant
+    title: 'Linguistic Cognitive Load Analysis on Dialogues with an Intelligent Virtual Assistant'
     year: '2023'
   -Ht6JFEAAAAJ:UeHWp8X0CEIC:
-    citations: 78
+    citations: 92
     title: 'Missing Information, Unresponsive Authors, Experimental Flaws: The Impossibility of Assessing the Reproducibility of Previous Human Evaluations in NLP'
     year: '2023'
-  -Ht6JFEAAAAJ:UebtZRa9Y70C:
-    citations: 13
-    title: 'others. 2023. Missing information, unresponsive authors, experimental flaws: The impossibility of assessing the reproducibility of previous human evaluations in NLP'
-    year: '23'
   -Ht6JFEAAAAJ:W7OEmFMy1HYC:
     citations: 6
-    title: "ReproHum# 0712-01: Human evaluation reproduction report for \u201Chierarchical sketch induction for paraphrase generation\u201D"
+    title: 'ReproHum# 0712-01: Human evaluation reproduction report for “hierarchical sketch induction for paraphrase generation”'
     year: '2024'
   -Ht6JFEAAAAJ:WF5omc3nYNoC:
-    citations: 1
+    citations: 2
     title: 'UIC at ArchEHR-QA 2025: Tri-Step Pipeline for Reliable Grounded Medical Question Answering'
     year: '2025'
   -Ht6JFEAAAAJ:Y0pCki6q_DkC:
     citations: 9
-    title: Human Evaluation Reproduction Report for Data-to-text Generation with Macro Planning
+    title: 'Human Evaluation Reproduction Report for Data-to-text Generation with Macro Planning'
     year: '2023'
   -Ht6JFEAAAAJ:_FxGoFyzp5QC:
     citations: 2
-    title: "\u201CCan ChatGPT Answer Patient's Questions?\u201D: A Preliminary Analysis"
+    title: '“Can ChatGPT Answer Patient''s Questions?”: A Preliminary Analysis'
     year: '2025'
   -Ht6JFEAAAAJ:d1gkVwhDpl0C:
-    citations: 6
+    citations: 7
     title: 'Reproducibility of exploring neural text simplification models: A review'
     year: '2022'
   -Ht6JFEAAAAJ:eQOLeE2rZwMC:
@@ -66,26 +58,26 @@ papers:
     title: 'Machine Learning and Open Science: On Risks and Challenges'
     year: '2024'
   -Ht6JFEAAAAJ:hqOjcs7Dif8C:
-    citations: 0
-    title: Real-World Evaluation of an AI Agent Drafting Translational Impact Summaries
+    citations: 1
+    title: 'Real-World Evaluation of an AI Agent Drafting Translational Impact Summaries'
     year: '2026'
   -Ht6JFEAAAAJ:qjMakFHDy7sC:
-    citations: 23
-    title: Effects of an intelligent virtual assistant on office task performance and workload in a noisy environment
+    citations: 24
+    title: 'Effects of an intelligent virtual assistant on office task performance and workload in a noisy environment'
     year: '2023'
   -Ht6JFEAAAAJ:u-x6o8ySG0sC:
     citations: 0
-    title: RoboCupRescue 2015-Robot League Team< MRL (Iran)
+    title: 'RoboCupRescue 2015-Robot League Team< MRL (Iran)'
     year: '2015'
   -Ht6JFEAAAAJ:u5HHmVD_uO8C:
     citations: 12
-    title: RoboCup rescue 2016 team description paper MRL
+    title: 'RoboCup rescue 2016 team description paper MRL'
     year: '2016'
   -Ht6JFEAAAAJ:ufrVoPGSRksC:
     citations: 2
     title: 'ReproHum:# 0744-02: Investigating the Reproducibility of Semantic Preservation Human Evaluations'
     year: '2025'
   -Ht6JFEAAAAJ:zYLM7Y9cAGgC:
-    citations: 4
+    citations: 5
     title: 'Investigating Reproducibility at Interspeech Conferences: A Longitudinal and Comparative Perspective'
     year: '2023'
