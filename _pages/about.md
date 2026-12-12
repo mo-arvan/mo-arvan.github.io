@@ -31,5 +31,3 @@ My current work covers AI agents evaluated inside the workflows they serve (JCTS
 My PhD research, _Machine Learning and Open Science: On Risks and Challenges_ (UIC, 2024, advised by Natalie Parde), studied evaluation and reproducibility in machine learning as a measurement problem, treating uncertainty in evaluation as something to quantify rather than ignore. I examined whether released source code is enough to reproduce a result (EMNLP 2022) and the reproducibility of human evaluations, finding 66% relative variability in grammar scores for the same system in a reproduction study with the international ReproHum consortium (HumEval 2023, Insights 2023).
 
 Outside research, I build public-interest projects on transparency in civic systems, such as [_Chicago's Fire Inspection Gap_](/blog/2026/chicagos-fire-inspection-gap/) (2026).
-
-Before graduate school, I was a software engineer, a startup co-founder, and a robotics researcher on a RoboCup Rescue team. I hold a BSc in Software Engineering from Qazvin Islamic Azad University.
