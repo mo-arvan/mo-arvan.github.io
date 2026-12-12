@@ -24,8 +24,10 @@ latest_posts:
   limit: 3
 ---
 
-I build AI systems for high-stakes settings and test whether they deserve trust. I am a postdoctoral research scholar at the University of Illinois Chicago, where most of my work is in clinical care.
+I build AI systems for settings where a wrong answer has consequences, and I measure whether they are good enough to trust. I am a postdoctoral research scholar at the University of Illinois Chicago, where I work on clinical AI.
 
-My approach starts from where a system actually fails. I design against that failure and decide what counts as success before measuring anything. I came to this through reproducibility research in NLP, which asked whether published results hold up when someone else runs them.
+The measure has to fit the decision. When we built an AI agent that drafts research impact records for a translational science program, an F1 score would have said little. What mattered was that reviewers accepted or edited about 82% of its findings, with a median of 14 minutes of review per scholar against an estimated 15 hours of manual assembly.
 
-Alongside my academic research, I build independent public-interest projects on transparency and accountability in algorithmic and civic systems, such as [Chicago's Fire Inspection Gap](/blog/2026/chicagos-fire-inspection-gap/).
+I came to this through reproducibility research in NLP. In a multi-lab study of published human evaluations, only 13% of the papers we screened had enough information and low enough barriers to even attempt a reproduction.
+
+Outside academia, I apply the same approach to public systems. [Chicago's Fire Inspection Gap](/blog/2026/chicagos-fire-inspection-gap/) starts from an audit finding that only 16.8% of the city's fire inspection records showed an annual inspection, then builds a public-data inventory, a risk-ranked inspection queue, and a costed plan to close the gap.
