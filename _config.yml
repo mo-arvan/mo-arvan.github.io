@@ -234,13 +234,14 @@ exclude:
   - docker-compose.yml
   - docker-compose-slim.yml
   - docs/
+  - test/
+  - UPGRADE-NOTES.md
   - Gemfile
   - Gemfile.lock
   - LICENSE
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -250,6 +251,7 @@ exclude:
   - _pages/about_einstein.md
   - _pages/dropdown.md
   - _pages/profiles.md
+  - _pages/plugins.md
   - _pages/projects.md
   - _pages/repositories.md
   - _posts/2015-*.md
@@ -257,10 +259,12 @@ exclude:
   - _posts/2020-*.md
   - _posts/2021-*.md
   - _posts/2022-02-01-redirect.md
+  - _posts/2022-10-15-rtl.md
   - _posts/2022-12-10-giscus-comments.md
   - _posts/2023-*.md
   - _posts/2024-*.md
   - _posts/2025-03-26-plotly.md
+  - _posts/2025-04-28-marimo.md
   - _projects/?_project.md
   - _teachings/data-science-fundamentals.md
   - _teachings/introduction-to-machine-learning.md
