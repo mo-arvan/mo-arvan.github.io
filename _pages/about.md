@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: AI evaluation for high-stakes systems
+subtitle: Building and evaluating AI for high-stakes decisions
 
 profile:
   align: right
@@ -24,8 +24,8 @@ latest_posts:
   limit: 3
 ---
 
-I evaluate AI systems in high-stakes settings. I define what evidence should count before a system is trusted, and I build the measurement that makes failure visible. I am a postdoctoral research scholar at the University of Illinois Chicago. I work in clinical care because that is where I have data access and collaborators; the evaluation method carries over to other domains.
+I build AI systems for high-stakes settings and test whether they deserve trust. I am a postdoctoral research scholar at the University of Illinois Chicago, working mostly in clinical care, where I have the data access and collaborators to study systems in real use.
 
-The method is the same everywhere: characterize the failure empirically, derive the requirement from the real bottleneck, and define success and unacceptable failure before measuring. I came to it through reproducibility research in NLP, asking whether published results and human evaluations hold up when someone else runs them.
+My approach starts from where a system actually fails. I design against that failure and decide what counts as success before measuring anything. I came to this through reproducibility research in NLP, which asked whether published results hold up when someone else runs them.
 
 Alongside my academic research, I build independent public-interest projects on transparency and accountability in algorithmic and civic systems, such as [Chicago's Fire Inspection Gap](/blog/2026/chicagos-fire-inspection-gap/).
