@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Researcher, Builder, Writer
+subtitle: AI evaluation for high-stakes systems
 
 profile:
   align: right
@@ -10,11 +10,11 @@ profile:
   image_circular: true # crops the image to make it circular
   more_info:
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: false
+  enabled: true
   scrollable: true
   limit: 5
 
@@ -24,6 +24,8 @@ latest_posts:
   limit: 3
 ---
 
-I am a computer scientist and postdoctoral research scholar at the University of Illinois Chicago. My academic work focuses on clinical informatics, AI evaluation, and decision support.
+I evaluate AI systems in high-stakes settings. I define what evidence should count before a system is trusted, and I build the measurement that makes failure visible. I am a postdoctoral research scholar at the University of Illinois Chicago, and clinical care is the arena where I hold data access and collaborators; the evaluation method is the part that transfers.
 
-More broadly, I study how high-stakes information systems shape consequential decisions, and how they fail when their logic is opaque, their evaluation is incomplete, or their workflows break at the point of use. Alongside my academic research, I also build independent public-interest and product experiments around transparency, legibility, and user control in algorithmic systems.
+The method is the same everywhere: characterize the failure empirically, derive the requirement from the real bottleneck, and define success and unacceptable failure before measuring. Recent work evaluates an AI agent inside the real workflow it serves ([Journal of Clinical and Translational Science](https://doi.org/10.1017/cts.2026.10891)), grounds clinical question answering in the patient record ([ArchEHR-QA 2026](https://aclanthology.org/2026.cl4health-1.45/), third on evidence identification), and builds a computable phenotype for undiagnosed hypermobile Ehlers-Danlos syndrome ([JMIR Research Protocols](https://doi.org/10.2196/91647)). Before that, I worked on reproducibility in NLP, including the multi-lab [ReproHum](https://aclanthology.org/2023.insights-1.1/) study of whether published human evaluations can be repeated.
+
+Alongside my academic research, I build independent public-interest projects on transparency and accountability in algorithmic and civic systems, such as [Chicago's Fire Inspection Gap](/blog/2026/chicagos-fire-inspection-gap/).

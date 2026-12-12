@@ -115,7 +115,7 @@ max_width: 930px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://mo-arvan.github.io/assets/img/profile_pic.png # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -252,7 +252,6 @@ exclude:
   - _pages/dropdown.md
   - _pages/profiles.md
   - _pages/plugins.md
-  - _pages/projects.md
   - _pages/repositories.md
   - _posts/2015-*.md
   - _posts/2018-*.md
@@ -265,7 +264,6 @@ exclude:
   - _posts/2024-*.md
   - _posts/2025-03-26-plotly.md
   - _posts/2025-04-28-marimo.md
-  - _projects/?_project.md
   - _teachings/data-science-fundamentals.md
   - _teachings/introduction-to-machine-learning.md
   - assets/img/[0-9]*.jpg
@@ -401,6 +399,8 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
+  sort_by: year
+  order: descending
 
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid

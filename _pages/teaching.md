@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: teaching
 description: Teaching materials and received reviews
-nav: true
+nav: false
 nav_order: 4
 ---
 I was a TA in the Department of Computer Science at UIC.
