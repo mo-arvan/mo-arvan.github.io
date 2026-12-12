@@ -5,6 +5,10 @@ on:
     - cron: "0 14 * * 1"
   workflow_dispatch:
 
+concurrency:
+  group: sync-orcid
+  cancel-in-progress: false
+
 permissions:
   contents: write
   actions: write
@@ -28,5 +32,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add _bibliography/papers.bib _news
           git commit -m "Add new publications from ORCID"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
           git push
           gh workflow run deploy.yml --ref "${GITHUB_REF_NAME}"
